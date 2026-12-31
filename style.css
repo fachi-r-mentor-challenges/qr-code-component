@@ -5,6 +5,7 @@
   --col-slate-300: hsl(212, 45%, 89%);
   --col-slate-500: hsl(216, 15%, 48%);
   --col-slate-900: hsl(218, 44%, 22%);
+  --shadow: 0px 25px 25px 0px rgba(0 0 0 / 4.77%);
 }
 
 img {
@@ -24,39 +25,37 @@ body {
   font-weight: 400;
   font-style: normal;
   font-size: 16px;
+}
 
-  .card {
-    max-width: 20rem;
-    border-radius: 20px;
-    padding: 1rem 1rem 2.5rem;
-    background-color: var(--col-white);
-    box-shadow: 0px 25px 25px 0px rgba(0 0 0 / 4.77%);
+.card {
+  max-width: 20rem;
+  border-radius: 20px;
+  padding: 1rem 1rem 2.5rem;
+  background-color: var(--col-white);
+  box-shadow: var(--shadow);
+}
 
-    .img-container {
-      aspect-ratio: 1/1;
-      width: 100%;
-      overflow: hidden;
-      border-radius: 10px;
-      margin-bottom: 1.25rem;
-    }
+.img-container {
+  aspect-ratio: 1/1;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-block-end: 1.25rem;
+}
 
-    .description {
-      padding: 0 1rem;
-      text-align: center;
-
-      .heading {
-        margin-bottom: 1rem;
-        color: var(--col-slate-900);
-        font-size: 1.375em;
-        font-weight: 700;
-      }
-
-      .subtitle {
-        color: var(--col-slate-500);
-        font-size: 0.9375em;
-      }
-    }
-  }
+.description {
+  padding: 0 1rem;
+  text-align: center;
+}
+.description .heading {
+  margin-block-end: 1rem;
+  color: var(--col-slate-900);
+  font-size: 1.375em;
+  font-weight: 700;
+}
+.description .subtitle {
+  color: var(--col-slate-500);
+  font-size: 0.9375em;
 }
 
 .attribution {
