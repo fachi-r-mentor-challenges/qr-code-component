@@ -21,7 +21,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 ### Links
 
 - Solution URL: [Github](https://github.com/fachi-r-mentor-challenges/qr-code-component)
-- Live Site URL: [Github Pages](https://github.com/fachi-r-mentor-challenges.github.io/qr-code-component)
+- Live Site URL: [Github Pages](https://fachi-r-mentor-challenges.github.io/qr-code-component/)
 
 ## My process
 
